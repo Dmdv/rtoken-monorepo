@@ -9845,9 +9845,9 @@ lodash.trim@^4.5.1:
   integrity sha1-NkJefukL5KpeJ7zruFt9EepHqlc=
 
 lodash.trimend@^4.5.1:
-  version "4.5.1"
-  resolved "https://npm.patrickgallagher.dev:443/lodash.trimend/-/lodash.trimend-4.5.1.tgz#12804437286b98cad8996b79414e11300114082f"
-  integrity sha1-EoBENyhrmMrYmWt5QU4RMAEUCC8=
+  version "4.18.0"
+  resolved "https://registry.yarnpkg.com/lodash.trimend/-/lodash.trimend-4.18.0.tgz#91ebdad4158d3f5a7ced0f14a6229cd6a042e399"
+  integrity sha512-8w2M3nZAWLN1OX/6mTPCwRlZiD/LhVyPV9l7DEbkd9wybExvg9AcCjbD19swj6oVzX5hcMZHp3/Y1b4Sl3sHKg==
 
 lodash.trimstart@^4.5.1:
   version "4.5.1"
